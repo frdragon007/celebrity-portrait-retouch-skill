@@ -1,0 +1,5 @@
+name: "celebrity_portrait_retouch"
+title: "Celebrity Portrait Retouch"
+description: "Retouch an ordinary personal photo into a celebrity-style portrait with professional light, skin texture, color grading, styling, and background cleanup while preserving identity."
+category: "Work and knowledge"
+include_in_prompt: true
