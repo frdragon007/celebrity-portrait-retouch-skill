@@ -1,5 +1,23 @@
 # 《星修》Celebrity Portrait Retouch Skill
 
+## 适合场景
+发圈工作照、抖音小红书头像、简历主页、海报壁纸。必须还是本人，保留毛孔纹理。
+
+## 怎么安装
+```bash
+git clone https://github.com/frdragon007/celebrity-portrait-retouch-skill.git
+python3 scripts/build_prompt.py --list-styles
+```
+
+## 示例输出
+> 用《星修》Skill，把这张照片修成明星写真，影棚高级灰，自然一点。
+
+默认交付自然版+明星版，附提示词和文案。
+
+[示例图位置：原图/精修对照，待补真实图]
+
+---
+
 把普通人的日常照片，修成明星写真的质感。
 
 明星照片好看，不只是颜值。真正的差距在五件事：**光线、皮肤质感、色彩、背景、造型**。这个 Skill 把专业修图师的工作流固化下来，先诊断原图问题，再按顺序精修，最后质检交付。
